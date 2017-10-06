@@ -1,5 +1,3 @@
-# Build and Deploy
-
 ## Overview
 The samples are currently deployed to seperate applications on [Heroku](https://www.heroku.com/home). After building a local copy of the samples, the three WAR files are deployed to their app on Heroku.
 
