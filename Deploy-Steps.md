@@ -18,10 +18,10 @@ Note - The `openshift` profile creates the sample war files with the correct nam
 
 ### Deploy to Heroku
 1. Goto `wcomponents-samples` directory.
-2. `heroku war:deploy target/chart.war --app wcomponents-samples-chart` 
-3. `heroku war:deploy target/client.war --app wcomponents-samples-client` 
-4. `heroku war:deploy target/fileupload.war --app wcomponents-samples-fileupload` 
+2. `heroku war:deploy target/chart.war --app wcomponents-samples-chart --webapp-runner 8.5.9.0` 
+3. `heroku war:deploy target/client.war --app wcomponents-samples-client --webapp-runner 8.5.9.0` 
+4. `heroku war:deploy target/fileupload.war --app wcomponents-samples-fileupload --webapp-runner 8.5.9.0` 
 
-Note - Requires `JAVA 8` to run heroku deploy
-
+Note - Requires `JAVA 8` to run heroku deploy.
+Note - The '8.5.9.0' version of webapp-runner is specified as newer versions cause a issue with the JSR107 redis caching provider included in the runner.
 
